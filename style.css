@@ -1,0 +1,90 @@
+body{
+  background-color: #778da9;
+  background-image: url('./images/tile_background.png');
+  background-size: 30rem;
+  background-blend-mode: overlay;
+  font-family: "Roboto", sans-serif;
+  color: #1b263b;
+  text-align: center;
+}
+#pp{
+  border-radius: 50%;
+  box-shadow: 0 0 0.7rem #1b263b;
+}
+.boxes{
+  border: 3px solid #415a77;
+  border-radius: 7px;
+  background-color: #e0e1dd;
+  line-height: 1.7rem;
+  padding: 1rem;
+  margin: 0 7rem;
+}
+#music{
+  margin: 1rem 7.5em;
+}
+
+h1, h2, h3{
+  font-family: "Bowlby One SC", sans-serif;
+  letter-spacing: -0.02rem;
+}
+h1, h2, #sub{
+  margin: 0.2em 0;
+}
+#knopf{
+  text-decoration: none;
+  border: 3px solid #415a77;
+  background-color: #e0e1dd;
+  color: #1b263b;
+  padding: 0.5rem;
+  font-weight: 500;
+  border-radius: 7px;
+}
+#knopf:hover{
+  background-color: #1b263b;
+  color: #e0e1dd;
+  font-size: 1.08em;
+  font-weight: 700;
+}
+.links-inline{
+  padding: 0;
+}
+.links-inline li {
+  display: inline;
+}
+i{
+  color: #1b263b;
+  font-size: 1.5em;
+  padding-left: 0.5em;
+  padding-right: 0.5em;
+}
+
+
+
+
+@media (prefers-reduced-motion: no-preference) {
+  i, #knopf{
+    transition: all 0.3s ease;
+  }
+}
+i:hover{
+  color: #0d1b2a;
+  font-size: 1.6em;
+}
+
+@media (max-width: 550px) {
+  .boxes {
+    margin: 0 3rem;
+  }
+  #music{
+    margin: 1rem 3.5rem;
+  }
+}
+
+@media (max-width: 350px) {
+  .boxes {
+    margin: 0 auto;
+  }
+  #music{
+    margin: 1rem auto;
+  }
+}
